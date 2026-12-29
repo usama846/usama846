@@ -6,7 +6,7 @@ Computer Science student at the University of Karachi (UBIT) and aspiring penetr
 
 ## Education
 - BS Computer Science, University of Karachi (UBIT)
-- TCF Scholarship: awarded funding for semester fees after scoring 89% in Intermediate and clearing the selection interview
+- TCF Tertiary Scholarship: awarded funding for semester fees after scoring 89% in Intermediate and clearing the selection interview
 
 ## Lab Practice
 - **Network services:** enumeration, exploitation and privilege escalation on VMs running FTP, SSH, HTTP, SMB, SNMP and NFS
