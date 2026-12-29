@@ -4,6 +4,10 @@ Computer Science student at the University of Karachi (UBIT) and aspiring penetr
 
 [Resume](Usama_Shakeel_Ahmed_Resume.pdf) | [LinkedIn](https://linkedin.com/in/usamarind123/) | [Email](mailto:usamarind29@gmail.com)
 
+## Education
+- BS Computer Science, University of Karachi (UBIT)
+- TCF Scholarship: awarded funding for semester fees after scoring 89% in Intermediate and clearing the selection interview
+
 ## Lab Practice
 - **Network services:** enumeration, exploitation and privilege escalation on VMs running FTP, SSH, HTTP, SMB, SNMP and NFS
 - **File upload vulnerability:** obtained a shell from a vulnerable lab application using a listener
@@ -15,7 +19,7 @@ Computer Science student at the University of Karachi (UBIT) and aspiring penetr
 - **Programming & Databases:** Python, Java, Kotlin, MySQL (basic)
 
 ## Training
-- Certified Ethical Hacker (CEH) Training Course, Ashreitech Academy (December 2026)
+- Certified Ethical Hacker (CEH) Training Course, Ashreitech Academy (certificate expected January 2027)
 
 ## Currently Learning
 - Web application security: SQL injection, XSS and access control
